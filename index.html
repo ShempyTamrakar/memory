@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>साहिल के लिए ❤️</title>
+<meta name="claude:search" content="A Hindi farewell gift page for a friend leaving the office. Scroll through a story with gift-wrapped photos, videos and short poems.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#241510;color:#fbeedb;font:400 1.15rem/1.9 Mukta,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Kalam,cursive;line-height:1.5;color:#ffc65c;text-align:center}
+h1{font-size:clamp(1.8rem,7vw,3rem)}h2{font-size:clamp(1.5rem,5.5vw,2.2rem)}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.5rem;padding:2rem 1.2rem}
+main{max-width:720px;margin:auto;padding:0 1.2rem 6rem 3rem}
+section{padding:1.2rem 0;opacity:0;transform:translateY(50px);transition:.8s}
+section.seen{opacity:1;transform:none}
+p{margin:1rem 0}
+figure{margin:.9rem auto;position:relative;background:#fbeedb;padding:.6rem;border-radius:6px;box-shadow:0 14px 34px #0008;transform:rotate(-1deg)}
+figure:nth-of-type(even){transform:rotate(1.2deg)}
+figure img,figure video{display:block;width:100%;max-height:75vh;object-fit:contain;background:#000}
+.cover{position:absolute;inset:0;border:0;border-radius:6px;background:repeating-linear-gradient(45deg,#c0392b 0 22px,#a93226 22px 44px);color:#fff;font:700 1.4rem Kalam,cursive;cursor:pointer;transition:.7s;z-index:1}
+.cover.gone{opacity:0;transform:scale(1.3) rotate(8deg);pointer-events:none}
+.btn{font:700 1.3rem Kalam,cursive;border:0;border-radius:2rem;padding:.7rem 1.8rem;background:#ffc65c;color:#241510;cursor:pointer}
+#line{position:fixed;left:1.2rem;top:8vh;bottom:8vh;border-left:3px dashed #ffc65c80}
+#cup{position:absolute;left:-17px;top:0;font-size:1.7rem}
+.bit{position:fixed;top:-20px;animation:fall 3.5s linear forwards;pointer-events:none;z-index:5}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){section{opacity:1;transform:none;transition:none}.bit{display:none}}
+.poem{white-space:pre-line;font-size:1.25rem;line-height:1.9;opacity:0;transform:translateY(20px);transition:1s .4s}
+.poem.show{opacity:1;transform:none}
+h1,h2,h3{margin:.3rem 0}
+.verse{text-align:center;font:400 1.2rem/1.75 Kalam,cursive;margin:.7rem 0}
+.verse span{display:block;opacity:0;transform:translateY(10px);transition:opacity .8s,transform .8s}
+.verse.show span{opacity:1;transform:none}
+.poem{margin:0 0 .5rem}
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>❤️ एक दोस्त नहीं, हमारी छोटी सी फैमिली का हिस्सा... ❤️</h1>
+<h3>कुछ मुलाकातें यादें बन जाती हैं, और कुछ दोस्त परिवार...</h3>
+<button class="btn" onclick="document.querySelector('main section').scrollIntoView({behavior:'smooth'})">चाय चढ़ाओ</button>
+</div>
+<div id="line"><span id="cup">☕</span></div>
+<main></main>
+<template id="t">
+# गुड़गांव से बैंगलोर
+कहानी शुरू हुई थी गुड़गांव से बैंगलोर आने की बात से, तब कहाँ पता था कि इतना अपनापन जुड़ जाएगा एक मुलाकात से। ना तब इतनी बातें थीं, ना दोस्ती का कोई अंदाज़ा था, बस एक नॉर्मल सी जान-पहचान थी, और अपना-अपना रास्ता था।
+# 1 मार्च
+फिर आया वो 1 मार्च का दिन, जब बैंगलोर में शुरू हुआ हमारा एक नया चैप्टर। धीरे-धीरे मुलाकातें बढ़ीं, बातें बढ़ती गईं, और पता ही नहीं चला कब एक नॉर्मल फ्रेंडशिप परिवार बन गई।
+@shuru1.mp4
+@shuru2.mp4
+@dinner.jpg
+# चाय का दरबार
+फिर हर शाम का एक अपना ही इंतज़ार होता था, छोटी सी चाय की दुकान पर हमारा दरबार होता था। कभी ऑफिस की बातें, कभी दिल की परेशानी, कभी किसी की खिंचाई, तो कभी अपनी कहानी। वो चाय तो बस एक बहाना थी मेरे यार, असली सुकून तो था साथ बैठकर बातें करना हर बार।
+@chai.jpg
+# आदियोगी ट्रिप
+फिर आई हमारी आदियोगी वाली ट्रिप, जिसके हर पल में छुपी है एक अलग मेमोरी। गाड़ी में वो मस्ती, वो रास्ते और वहाँ का डोसा, हर छोटी बात पर हँसना, हर पल का अपना मज़ा। और लास्ट मोमेंट पर गाड़ी का खराब हो जाना, उस टेंशन में भी हमारा मस्ती करते जाना। मंज़िल तो बस एक जगह थी जहाँ हम घूमने गए थे, असली यादें तो हम साथ में बिताए उन पलों से लाए थे।
+@trip.jpg
+@rocks.jpg
+@train.mp4
+@queue.jpg
+@floor.jpg
+# हमारे किस्से
+कभी सृष्टि से लड़कर हमारे पास कंप्लेंट लेकर आना, और फिर अपनी तरफ की पूरी कहानी सुनाना। कभी यूनिक पेन को लेकर अपना अलग ही खेल जमाना, तो कभी प्राची का तुम्हारी चोटी बनाना। कितनी छोटी-छोटी बातें थीं, कितने अजीब से किस्से, पर आज वही तो सबसे ज़्यादा याद आते हैं हमें!
+@arm.jpg
+@choti.mp4
+@clip.jpg
+@foosball.jpg
+@diwali.mp4
+@bike.mp4
+# हॉस्पिटल वाली हँसी
+याद है वो वक्त जब हमारा पैर टूट गया था, दर्द अपनी जगह था, पर हॉस्पिटल में भी हँसी का सिलसिला चला था। फिर एक दिन तुम्हारी भी बारी आई, और हमने बिना बताए हॉस्पिटल ले जाने की प्लानिंग बनाई। तुम्हें चेकअप के लिए लेकर जाना और फिर तुम्हारा रिएक्शन, आज भी याद करके आ जाती है चेहरे पर स्माइल, मेरे यार!
+@hospital.jpg
+# सैंडविच, मैगी और बर्तन
+कभी तुम्हारे पीजी में सैंडविच बनाने पहुँच जाना, कभी टिफिन में मैगी और टोस्टर उठाकर ले आना। फिर सबका मिलकर मस्ती में खाना बनाना और खाना, और खाने के बाद सारे बर्तन तुमसे ही धुलवाना! ना किसी को खाने की पड़ी थी, ना बर्तनों की फिक्र, बस साथ में मस्ती करने का मिल जाता था एक और मौका हर बार!
+@bartan.mp4
+# कितना कुछ साथ जी लिया
+आज जब पीछे मुड़कर देखते हैं, तो लगता है कितना कुछ साथ में जी लिया। कितनी बार हँसे, कितनी बार एक-दूसरे को सताया, और कब इन छोटी-छोटी बातों ने इतना खास रिश्ता बना दिया, पता ही नहीं चला।
+# आख़िरी दिन
+आज तुम्हारा ऑफिस में आखिरी दिन है, और सच कहूँ तो थोड़ा अजीब सा लग रहा है। कल से वो रोज़ की मुलाकातें नहीं होंगी, ना चाय की वो महफ़िल, ना ऑफिस में वो शरारतें होंगी।
+@lastday1.mp4
+लेकिन साहिल, तुम सिर्फ एक कलीग बनकर नहीं आए थे, तुम तो कब हमारी छोटी सी फैमिली का हिस्सा बन गए, पता ही नहीं चला। तुम्हारे बिना ऑफिस ज़रूर थोड़ा खाली लगेगा, कुछ बातों पर हँसने का वो बहाना भी कम लगेगा।
+@cafe.jpg
+पर हमारी दोस्ती किसी ऑफिस तक थोड़ी सिमटने वाली है, ये तो वो यारी है जो ऑफिस के बाद भी चलने वाली है। नई जगह जाओ, नए लोगों से मिलो, खूब तरक्की करो, बस अपनी ये शरारतें और पागलपन कभी कम मत करो।
+@lastday2.mp4
+कुछ लोग ज़िंदगी में मिलते हैं और फिर बस याद बनकर रह जाते हैं, लेकिन कुछ दोस्त ऐसे होते हैं जो दूर होकर भी अपने ही कहलाते हैं। ऑफिस तो बस एक जगह थी जहाँ से हमारी कहानी शुरू हुई, असली दोस्ती तो उसके बाद बनी, और वो कभी खत्म नहीं होगी।
+@lastday3.mp4
+साहिल, आज तेरा लास्ट डे है ऑफिस में, पर हमारी गैंग में तेरी जगह हमेशा रहेगी। दुनिया में दोस्त हज़ार मिलेंगे, पर एक बात याद रखना, हमारी जैसी पागल गैंग दोबारा नहीं मिलेगी!
+जा मेरे भाई, खूब आगे बढ़, खूब नाम कमा, बस कभी अपने इन पागल दोस्तों को मत भूल जाना।
+# आख़िरी सरप्राइज़
+!
+</template>
+<script>
+const poems = {
+'arm.jpg':'तस्वीर के साथ एक आवाज़ भी है,\nइस याद में छुपा एक राज़ भी है।',
+'shuru1.mp4':'यारी पक्की हुई तो रंग जमने लगा,\nपहली वो मस्ती, हर चेहरा हँसने लगा।',
+'shuru2.mp4':'अपने जो बने तो फिर खुल के खेले,\nयादों के यहीं से लगने लगे मेले।',
+'dinner.jpg':'एक मेज़ पे बैठे तो घर सा लगा,\nपराये शहर में कोई अपना सा लगा।',
+'chai.jpg':'तेरे हाथ की ट्रे में बस चाय नहीं थी,\nवो शामें थीं, जिनकी कोई क़ीमत नहीं थी।',
+'bartan.mp4':'बर्तन तू धोता था, हम हँसते थे यार,\nअब वही रसोई करेगी तेरा इंतज़ार।',
+'trip.jpg':'आदियोगी के साये में मुस्काए थे हम,\nउस एक तस्वीर में सिमटे हैं कितने मौसम।',
+'rocks.jpg':'पत्थर पे बैठे थे बेफ़िक्र से हम,\nकाश वहीं थम जाता वक़्त का क़दम।',
+'train.mp4':'छुक-छुक वो रेल तो रुक गई कहीं,\nपर हँसी तेरी दिल से उतरी ही नहीं।',
+'queue.jpg':'कतार में खड़े भी कटते थे पल,\nवो साथ कहाँ से लाएँगे कल।',
+'floor.jpg':'ज़मीं पे भी बैठे तो लगा नहीं कम,\nतू पास था, और क्या माँगते हम।',
+'choti.mp4':'चोटी बनी तो तू शरमाया बहुत,\nउस पल ने हमको हँसाया बहुत।',
+'clip.jpg':'ये रूठा सा चेहरा, ये क्लिप का कमाल,\nयाद आएगा तो आँखें होंगी निहाल।',
+'foosball.jpg':'खेल में हार थी, न कोई जीत थी,\nसाथ बिताने की बस एक रीत थी।',
+'diwali.mp4':'देर रात जो मिलकर सजाए थे दीये,\nवो उजाले रहेंगे हमेशा तेरे लिए।',
+'bike.mp4':'बड़े होकर भी बच्चे बन जाते थे हम,\nतेरे संग भूल जाते थे सारे ग़म।',
+'hospital.jpg':'दर्द के कमरे में भी हँसी ढूँढ लाए,\nऐसे ही तो अपने पहचाने जाएँ।',
+'lastday1.mp4':'आज हँस रहा है, कल याद आएगा,\nये चेहरा नज़र से कहाँ जाएगा।',
+'cafe.jpg':'बातें बहुत थीं, पर होंठ रुक गए,\nविदा के ख़याल से ही नैन झुक गए।',
+'lastday2.mp4':'जा झूम के जा, तेरा आसमाँ बड़ा है,\nपर याद रख, पीछे तेरा घर खड़ा है।',
+'lastday3.mp4':'सामने बैठा है, और दिल भर आया,\nतू दोस्त नहीं, तू अपना ही साया।',
+};
+const main = document.querySelector('main');
+let sec;
+const add = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; sec.append(e); return e; };
+document.getElementById('t').content.textContent.trim().split('\n').forEach(l => {
+  if (l[0] === '#') { sec = document.createElement('section'); main.append(sec); add('h2', l.slice(2)); }
+  else if (l[0] === '@') {
+    const file = l.slice(1), isVideo = file.endsWith('.mp4');
+    const fig = add('figure'), el = document.createElement(isVideo ? 'video' : 'img');
+    if (isVideo) { el.controls = true; el.playsInline = true; el.preload = 'metadata'; el.style.minHeight = '220px';
+      el.onplay = () => document.querySelectorAll('video').forEach(v => v !== el && v.pause());
+      new IntersectionObserver(([x]) => x.isIntersecting || el.pause()).observe(el);
+    } else { el.alt = 'हमारी याद'; el.style.minHeight = '220px'; }
+    el.src = file;
+    const cover = document.createElement('button');
+    cover.className = 'cover';
+    cover.textContent = isVideo ? 'मोड़ा हुआ पन्ना: video है, खोलो' : 'मोड़ा हुआ पन्ना: खोलो';
+    cover.onclick = () => { cover.classList.add('gone'); if (isVideo) el.play().catch(() => {}); };
+    fig.append(el, cover);
+    if (file === 'arm.jpg') {
+      const au = document.createElement('audio'); au.src = 'voice.mp3'; au.controls = true; au.preload = 'metadata';
+      au.style.cssText = 'display:block;width:100%;margin-top:.5rem';
+      fig.append(au);
+      cover.textContent = 'इस पन्ने में आवाज़ है, खोलो';
+      cover.addEventListener('click', () => au.play().catch(() => {}));
+      au.onplay = () => document.querySelectorAll('video').forEach(v => v.pause());
+      document.addEventListener('play', e => e.target.tagName === 'VIDEO' && au.pause(), true);
+      new IntersectionObserver(([x]) => x.isIntersecting || au.pause()).observe(fig);
+    }
+    const poem = add('h3', poems[file]); poem.className = 'poem';
+    cover.addEventListener('click', () => poem.classList.add('show'));
+  } else if (l === '!') {
+    const b = add('button', 'दिल से एक बात 💛'); b.className = 'btn'; b.style.cssText = 'display:block;margin:1.5rem auto';
+    const h = add('h2', 'गुडबाय नहीं बोलेंगे तुझे, क्योंकि अपनों से अलविदा नहीं कहते... बस अगली चाय की मुलाकात का इंतज़ार करते हैं! ❤️');
+    h.hidden = true;
+    b.onclick = () => { h.hidden = false; b.remove();
+      for (let i = 0; i < 60; i++) { const s = document.createElement('span'); s.className = 'bit';
+        s.textContent = ['❤️','☕','✨','🎉'][i % 4]; s.style.left = Math.random() * 95 + 'vw'; s.style.animationDelay = Math.random() * 2 + 's';
+        document.body.append(s); setTimeout(() => s.remove(), 6000); } };
+  } else {
+    const p = add('p'); p.className = 'verse';
+    let buf = '';
+    const parts = l.split(/(?<=[,।!])\s+/);
+    parts.forEach((t, i) => {
+      buf += (buf ? ' ' : '') + t;
+      if (buf.length < 22 && i < parts.length - 1) return;
+      const line = document.createElement('span'); line.textContent = buf;
+      line.style.transitionDelay = p.children.length * .25 + 's';
+      p.append(line); buf = '';
+    });
+  }
+});
+const lines = new IntersectionObserver(a => a.forEach(x => x.isIntersecting && x.target.classList.add('show')), {threshold:.15});
+document.querySelectorAll('.verse').forEach(v => lines.observe(v));
+const io = new IntersectionObserver(a => a.forEach(x => x.isIntersecting && x.target.classList.add('seen')));
+document.querySelectorAll('section').forEach(s => io.observe(s));
+const line = document.getElementById('line'), cup = document.getElementById('cup');
+addEventListener('scroll', () => {
+  const r = scrollY / (document.documentElement.scrollHeight - innerHeight);
+  cup.style.top = r * (line.offsetHeight - 40) + 'px';
+});
+</script>
+<style>
+body{background:#efe6d2 repeating-linear-gradient(transparent 0 31px,#7d93b533 31px 32px);color:#2b2a4c;font-family:Kalam,cursive}
+body::before{content:'';position:fixed;top:0;bottom:0;left:1.7rem;border-left:2px solid #c4554d88}
+h1,h2,h3{color:#8c2f28}
+#line{display:none}
+main{padding:0 1rem 8rem 2.4rem}
+h2{text-decoration:underline wavy #c4554d66;text-underline-offset:8px}
+.ing{text-align:center;color:#6d6a8a;margin:0;font-size:1rem}
+figure{background:#fffdf7;padding:.6rem .6rem 1.1rem;border-radius:1px;box-shadow:2px 6px 14px #0003;transform:rotate(-1.6deg)}
+figure:nth-of-type(even){transform:rotate(1.3deg)}
+figure::before{content:'';position:absolute;z-index:2;top:-11px;left:38%;width:90px;height:24px;background:#d9c27a99;transform:rotate(-4deg)}
+.cover{border-radius:1px;background:linear-gradient(225deg,#efe6d2 0 36px,#c9a876 37px);color:#2b2a4c;font-size:1.2rem}
+.btn{background:#8c2f28;color:#fffdf7;border-radius:6px 18px 8px 16px}
+#glass{position:fixed;right:6px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:6;width:70px;pointer-events:none;transition:right .9s,transform .9s;transform-origin:bottom center}
+#glass svg{display:block;width:100%;overflow:visible;filter:drop-shadow(0 5px 5px #0004)}
+#level{transition:transform .6s}
+#wave{animation:wave 2s linear infinite}
+@keyframes wave{to{transform:translateX(-30px)}}
+#steam path{fill:none;stroke:#8d8478;stroke-width:3;stroke-linecap:round;animation:steam 2.6s ease-in-out infinite;opacity:0}
+#steam path:nth-child(2){animation-delay:.8s}#steam path:nth-child(3){animation-delay:1.6s}
+@keyframes steam{30%{opacity:.8}to{transform:translateY(-22px);opacity:0}}
+#glass small{display:none;position:absolute;width:140px;left:-35px;bottom:-4px;text-align:center}
+#glass.served{right:calc(50% - 35px);transform:scale(1.6)}
+main section:last-child{padding-bottom:13rem}
+@media(prefers-reduced-motion:reduce){#wave,#steam path{animation:none}}
+#bill{position:fixed;inset:0;z-index:10;background:#2b1b14ee;overflow:auto;display:flex;padding:1.5rem 1rem}
+#bill div{margin:auto;width:min(100%,380px);background:#fffdf7;padding:1.5rem 1.2rem;text-align:center;border-bottom:8px dotted #c9a876}
+#bill table{width:100%;border-block:2px dashed #2b2a4c;margin:1rem 0;text-align:left}
+#bill td:last-child{text-align:right}
+</style>
+<script>
+(() => {
+const steps = ['पहले थोड़ा पानी: बस जान-पहचान','फिर आँच: 1 मार्च','चाय पत्ती: रंग चढ़ने लगा','इलायची: सफ़र की ख़ुशबू','अदरक: थोड़ी शरारत, थोड़ी तीखी','थोड़ी सी फ़िक्र भी पड़ी','दूध: अब घर वाला स्वाद','चीनी: सारी मीठी यादें','आख़िरी उबाल','छान लो, चाय तैयार है'];
+document.querySelectorAll('main section h2:first-child').forEach((h, i) => {
+  const p = document.createElement('p'); p.className = 'ing'; p.textContent = steps[i] || ''; h.before(p);
+});
+const glass = document.createElement('div'); glass.id = 'glass'; glass.setAttribute('aria-hidden', 'true');
+let waves = 'M0 0'; for (let i = 0; i < 6; i++) waves += ' q7.5 -5 15 0 t15 0'; waves += ' V100 H0 Z';
+glass.innerHTML = `<svg viewBox="0 0 70 100"><defs><clipPath id="in"><path d="M9 14 L61 14 L53 92 Q52 96 47 96 L23 96 Q18 96 17 92 Z"/></clipPath></defs>
+<g id="steam"><path d="M22 6q-7 -8 0 -16"/><path d="M35 6q7 -8 0 -16"/><path d="M48 6q-7 -8 0 -16"/></g>
+<path d="M6 10 L64 10 L56 94 Q55 99 49 99 L21 99 Q15 99 14 94 Z" fill="#fff8" stroke="#2b2a4c" stroke-width="2"/>
+<g clip-path="url(#in)"><g id="level"><path id="wave" d="${waves}"/></g></g>
+<path d="M19 45L23 94M30 45L32 95M40 45L38 95M51 45L47 94" stroke="#fff9" stroke-width="3" fill="none"/>
+<ellipse cx="35" cy="10" rx="29" ry="4" fill="none" stroke="#2b2a4c" stroke-width="2"/></svg>`;
+document.body.append(glass);
+const fill = () => {
+  const r = Math.min(1, scrollY / (document.documentElement.scrollHeight - innerHeight || 1));
+  glass.querySelector('#level').style.transform = `translateY(${88 - r * 66}px)`;
+  glass.querySelector('#wave').style.fill = `hsl(${200 - Math.min(1, r * 2.5) * 172} 58% ${72 - r * 28}%)`;
+  glass.querySelector('#steam').style.display = r > .35 ? '' : 'none';
+};
+addEventListener('scroll', fill, {passive:true}); fill();
+new IntersectionObserver(([x]) => glass.classList.toggle('served', x.isIntersecting)).observe(document.querySelector('main section:last-child .btn'));
+const names = {'shuru1.mp4':'यारी के बाद पहली मस्ती','shuru2.mp4':'मस्ती का पहला मैदान','dinner.jpg':'एक मेज़, पूरा परिवार','chai.jpg':'हमारे दरबार का राजा','trip.jpg':'आदियोगी वाली याद','rocks.jpg':'पत्थर पर ठहरा लम्हा','train.mp4':'छुक-छुक वाली गपशप','queue.jpg':'कतार का क़िस्सा','floor.jpg':'ज़मीन से जुड़े लोग','arm.jpg':'एक आवाज़, एक राज़','choti.mp4':'चोटी कांड का सच','clip.jpg':'क्लिप वाले साहब','foosball.jpg':'मैदान-ए-जंग','diwali.mp4':'रात वाली रौशनी','bike.mp4':'बचपन की सवारी','hospital.jpg':'मरीज़ का आराम','bartan.mp4':'बर्तन का गुप्त रिकॉर्ड','lastday1.mp4':'आख़िरी दिन की हँसी','cafe.jpg':'वो शाम, वो बातें','lastday2.mp4':'झूमता हुआ अलविदा','lastday3.mp4':'दिल वाली बात'};
+document.querySelectorAll('figure').forEach(f => {
+  const c = f.querySelector('.cover'), m = f.querySelector('img,video');
+  if (c && m) c.textContent = names[m.getAttribute('src')] || 'एक याद';
+});
+const end = [...document.querySelectorAll('main .btn')].pop();
+const bye = end.parentElement.querySelector('h2[hidden]');
+end.textContent = 'बिल ले आओ';
+end.onclick = () => {
+  document.querySelectorAll('video,audio').forEach(m => m.pause());
+  const b = document.createElement('div'); b.id = 'bill';
+  b.innerHTML = `<div><h2>हमारी चाय की दुकान</h2><p>ग्राहक: साहिल<br>खाता खुला: 1 मार्च</p><table>
+  <tr><td>कटिंग चाय</td><td>अनगिनत</td></tr><tr><td>खिंचाई</td><td>बेहिसाब</td></tr><tr><td>बर्तन धुलाई</td><td>तेरे नाम</td></tr><tr><td>यादें</td><td>अनमोल</td></tr></table>
+  <h3>बाक़ी: अगली चाय</h3><p></p><button class="btn">खाता खुला रखो</button></div>`;
+  b.querySelector('h3 + p').textContent = bye.textContent;
+  b.querySelector('button').onclick = () => b.remove();
+  document.body.append(b);
+};
+})();
+</script>
+</body>
+</html>
